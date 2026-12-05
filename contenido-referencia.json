@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "educacion",
+    "area": "Educación",
+    "icon": "node-2-178.png",
+    "photo": "node-2-215.png",
+    "title": "III Coloquio de Investigación en Educación",
+    "date": "21 de abril de 2027",
+    "summary": "La IA como potencializador de enseñanza-aprendizaje, invita a participar con propuestas de ponencias sobre trabajos de investigación-profesional vinculados a la temática de Inteligencia Artificial en educación.",
+    "theme": "La IA como potencializador de la enseñanza-aprendizaje",
+    "intro": [
+      "La educación abre nuevas rutas cuando la investigación se encuentra con la práctica docente. Este coloquio propone conversar sobre las posibilidades de la inteligencia artificial para enriquecer el aprendizaje y acompañar a quienes enseñan.",
+      "El encuentro reúne perspectivas sobre evaluación, inclusión, formación docente y uso ético de las tecnologías. Su horizonte es una educación centrada en las personas, capaz de examinar críticamente tanto los beneficios como los límites de la automatización.",
+      "Invitamos a docentes, estudiantes e investigadores a compartir preguntas, experiencias y proyectos. Las actividades propuestas combinan conferencias, mesas de trabajo y espacios de diálogo."
+    ],
+    "axes": [
+      "Diseño de experiencias de aprendizaje con IA",
+      "Evaluación y retroalimentación",
+      "Inclusión y accesibilidad educativa",
+      "Ética y formación docente"
+    ],
+    "topics": [
+      "Enseñar y aprender con inteligencia artificial",
+      "Evaluación, retroalimentación y autoría",
+      "Experiencias de innovación en el aula",
+      "Diseño de recursos educativos accesibles",
+      "Formación docente y pensamiento crítico"
+    ],
+    "source": "https://inquorum.udem.edu.mx/coloquio-de-investigacion-en-educacion",
+    "email": "inquorum.educacion@udem.edu"
+  },
+  {
+    "slug": "cine",
+    "area": "Cine",
+    "icon": "node-2-179.png",
+    "photo": "node-2-298.png",
+    "title": "III Coloquio Internacional de Estudios Fílmicos",
+    "date": "22 de abril de 2027",
+    "summary": "Con el tema Documental Social, Transitar las Realidades: Documental, Ficción e Hibridación invita a participar con propuestas de ponencias a los investigadores del fenómeno cinematográfico.",
+    "theme": "Transitar las realidades: documental, ficción e hibridación",
+    "intro": [
+      "El cine nos invita a mirar de nuevo. Este coloquio abre un espacio para explorar cómo el documental social observa, interpreta y transforma nuestra relación con las realidades que habitamos.",
+      "La propuesta pone en conversación el documental, la ficción y las formas híbridas. ¿Qué decisiones atraviesan una imagen? ¿Cómo se construye una mirada sobre otras personas? ¿Qué responsabilidades acompañan al acto de filmar?",
+      "Investigadores, estudiantes y realizadores podrán encontrar un punto de encuentro entre análisis y creación. Se propone una jornada de conferencias, mesas de investigación y conversación audiovisual."
+    ],
+    "axes": [
+      "Documental social y memoria",
+      "Fronteras entre documental y ficción",
+      "Ética de la representación",
+      "Investigación y creación audiovisual"
+    ],
+    "topics": [
+      "Miradas del documental social contemporáneo",
+      "Memoria, archivo y territorio",
+      "Ficción, realidad y formas híbridas",
+      "Conversatorio sobre procesos de realización",
+      "Nuevas rutas para la investigación fílmica"
+    ],
+    "source": "https://www.udem.edu.mx/es/educacion-y-humanidades-institucional/eventos/iii-coloquio-internacional-de-estudios-filmicos",
+    "email": "inquorum.cine@udem.edu"
+  },
+  {
+    "slug": "comunicacion",
+    "area": "Comunicación",
+    "icon": "node-2-176.png",
+    "photo": "node-2-312.png",
+    "title": "IX Congreso de investigación en comunicación",
+    "date": "23 Y 24 de abril de 2027",
+    "summary": "Espacio para el diálogo académico y profesional sobre trabajos científicos en las diferentes áreas de la comunicación.",
+    "theme": "Comunicación, cultura y nuevas realidades digitales",
+    "intro": [
+      "Comunicar es construir vínculos y formas de comprender el mundo. Este congreso reúne preguntas sobre los cambios sociales y tecnológicos que atraviesan los medios, las organizaciones y la vida cotidiana.",
+      "La interculturalidad, las narrativas digitales y las prácticas de consumo de información ofrecen un punto de partida para el intercambio. El encuentro invita a examinar cómo circulan los discursos y cómo se forman las comunidades en un entorno de transformación constante.",
+      "Durante dos jornadas propuestas, la investigación académica dialogará con experiencias profesionales mediante conferencias, paneles y mesas temáticas. Un espacio para escuchar otras perspectivas y formular nuevas preguntas."
+    ],
+    "axes": [
+      "Comunicación intercultural",
+      "Medios y ciudadanía",
+      "Audiencias y cultura digital",
+      "Comunicación organizacional"
+    ],
+    "topics": [
+      "Comunicación intercultural y vida pública",
+      "Narrativas, identidades y comunidades",
+      "Periodismo, audiencias y confianza",
+      "Comunicación organizacional y cambio social",
+      "Diálogo entre investigación y práctica"
+    ],
+    "source": "https://inquorum.udem.edu.mx/congreso-internacional-de-investigacion-en-comunicacion",
+    "email": "inquorum.comunicacion@udem.edu"
+  },
+  {
+    "slug": "humanidades",
+    "area": "Humanidades",
+    "icon": "node-2-177.png",
+    "photo": "node-2-326.png",
+    "title": "III Congreso Internacional de Investigación en Humanidades",
+    "date": "25 de abril de 2027",
+    "summary": "Resistencias, invita cordialmente a investigadoras e investigadores, docentes y estudiantes de todos los niveles a participar con propuestas de ponencias.",
+    "theme": "Resistencias",
+    "intro": [
+      "Las humanidades abren espacios para interrogar el presente y reconocer otras maneras de vivir en común. Bajo el tema Resistencias, este congreso propone pensar el papel de la memoria, los lenguajes, la cultura y la creación ante los desafíos contemporáneos.",
+      "Resistir también puede significar cuidar una historia, recuperar una voz o cuestionar aquello que parece inevitable. Desde perspectivas interdisciplinares, el encuentro invita a explorar cómo la reflexión humanística amplía nuestra comprensión de los conflictos sociales y culturales.",
+      "La propuesta convoca a investigadores, docentes y estudiantes a compartir trabajos y preguntas. Las mesas temáticas, conversaciones y presentaciones buscan favorecer el intercambio entre diferentes generaciones y campos de conocimiento."
+    ],
+    "axes": [
+      "Memoria, narrativas y discursos",
+      "Humanidades digitales",
+      "Ética y pensamiento contemporáneo",
+      "Literatura, arte y comunidad"
+    ],
+    "topics": [
+      "Humanidades y resistencias del presente",
+      "Memoria, archivos y discursos",
+      "Cultura digital y experiencia humana",
+      "Literatura, arte e imaginación política",
+      "Investigación estudiantil en humanidades"
+    ],
+    "source": "https://inquorum.udem.edu.mx/congreso-humanidades-2026",
+    "email": "inquorum.humanidades@udem.edu"
+  }
+]

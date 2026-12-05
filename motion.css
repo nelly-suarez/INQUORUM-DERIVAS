@@ -1,0 +1,35 @@
+/* Motion is decorative: content stays readable if JavaScript is unavailable. */
+.event-card,.contact-card,.axes li{transition:transform .35s cubic-bezier(.2,.7,.3,1),border-color .3s,box-shadow .3s}
+.event-photo,.photo-strip img,.symbol img,.area-badge img{transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.button{position:relative;isolation:isolate;overflow:hidden}
+.button:after{content:'';position:absolute;inset:-60% auto -60% -50%;width:28%;background:linear-gradient(90deg,transparent,#ffffff45,transparent);transform:skewX(-25deg);pointer-events:none}
+.page-nav a{transition:color .25s,border-color .25s}
+@media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){
+ body:not(.motion-paused) .event-card:hover{transform:translateY(-7px) scale(1.008);border-color:var(--mint);box-shadow:0 16px 35px #001aff24}
+ body:not(.motion-paused) .event-card:hover .event-photo{transform:scale(1.035)}
+ body:not(.motion-paused) .event-card:hover .area-badge img{transform:rotate(-9deg) scale(1.08)}
+ body:not(.motion-paused) .symbol:hover img{transform:translateY(-8px) rotate(5deg) scale(1.08)}
+ body:not(.motion-paused) .contact-card:hover,body:not(.motion-paused) .axes li:hover{transform:translateY(-4px);border-color:var(--mint)}
+ body:not(.motion-paused) .photo-strip img:hover{transform:scale(1.035)}
+ body:not(.motion-paused) .button:hover:after{animation:button-sheen .75s ease-out}
+}
+body:not(.motion-paused) .button:focus-visible:after{animation:button-sheen .75s ease-out}
+@keyframes button-sheen{to{left:130%}}
+@keyframes ambient-drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(10px,-14px) scale(1.035)}}
+@media(prefers-reduced-motion:no-preference){
+ .motion-ready .home-art img{animation:ambient-drift 16s ease-in-out infinite;animation-play-state:paused}
+ .motion-ready .home-art img:nth-child(2n){animation-duration:20s;animation-direction:reverse}
+ .motion-ready .home-art img:nth-child(3n){animation-duration:23s}
+ .motion-ready .home-art img.is-ambient-visible{animation-play-state:running}
+ .motion-paused .home-art img,.page-inactive .home-art img{animation-play-state:paused!important}
+}
+.reading-progress{position:fixed;inset:0 0 auto;height:3px;z-index:50;pointer-events:none;background:var(--gradient);transform:scaleX(0);transform-origin:left}
+.motion-controls{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;gap:8px;align-items:center}
+.motion-controls button{border:1px solid #8bb9ad;background:#070b10ed;color:white;border-radius:24px;padding:10px 14px;min-height:44px;font:500 12px 'Geologica',Arial,sans-serif;box-shadow:0 4px 18px #0006}
+.motion-controls button:hover{border-color:var(--yellow);color:var(--yellow)}
+.motion-controls .back-to-top{font-size:19px;min-width:44px;padding:8px 13px}
+.motion-paused{scroll-behavior:auto}
+body.motion-paused .button:hover{transform:none}
+@media(max-width:760px){.motion-controls{right:12px;bottom:12px}.motion-controls button{padding:9px 12px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
+@media print{.reading-progress,.motion-controls{display:none!important}*,*:before,*:after{animation:none!important;transform:none!important;opacity:1!important}}
